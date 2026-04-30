@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #0a0a0f;
+  color: #ffffff;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Arial, "Noto Sans", "Apple Color Emoji",
+    "Segoe UI Emoji";
+}
+
+::selection {
+  background: rgba(96, 165, 250, 0.25);
+}
+
+/* Luxury glass helpers */
+.glass {
+  background: rgba(17, 24, 39, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.grid-fade {
+  background-image: radial-gradient(
+      rgba(96, 165, 250, 0.12) 1px,
+      transparent 1px
+    ),
+    radial-gradient(rgba(139, 92, 246, 0.08) 1px, transparent 1px);
+  background-position: 0 0, 18px 18px;
+  background-size: 36px 36px;
+  mask-image: radial-gradient(circle at 30% 20%, black 0%, transparent 58%);
+}
+
