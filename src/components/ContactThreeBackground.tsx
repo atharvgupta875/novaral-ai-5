@@ -1,6 +1,6 @@
-/ / @ts-nocheck
-"use client";
 
+"use client";
+/ / @ts-nocheck
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Points, PointMaterial } from "@react-three/drei";
 import { useMemo, useRef } from "react";
